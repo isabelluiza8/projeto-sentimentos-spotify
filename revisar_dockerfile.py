@@ -1,4 +1,3 @@
-"""Revisor simples de Dockerfile: busca textual, não prova segurança nem funcionamento."""
 import sys
 from pathlib import Path
 
