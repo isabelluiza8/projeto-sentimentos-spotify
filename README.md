@@ -3,7 +3,7 @@
 Neste projeto criamos uma API que lê uma avaliação do Spotify e diz se ela é **positiva** ou **negativa**. A API roda dentro de um **container Docker** e tem uma página de testes (o **Swagger**), onde dá para digitar uma frase e ver a resposta.
 
 **Disciplina:** Projetar Aplicações Baseadas em IA na Nuvem
-**Professora:** Rayana Rocha
+
 **Autores:** Isabel e Raul Ramsés
 
 ---
