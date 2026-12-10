@@ -109,12 +109,6 @@ python testar_local.py
 python testar_api.py http://localhost:8000
 ```
 
-Também tem um script que revisa o `Dockerfile` e confere se ele segue boas práticas. O `Dockerfile_ruim` é um exemplo de propósito errado, para ver o revisor apontando os problemas:
-
-```bash
-python revisar_dockerfile.py                   # o nosso Dockerfile
-python revisar_dockerfile.py Dockerfile_ruim   # o exemplo com problemas
-
 ---
 
 ## Arquivos do projeto
