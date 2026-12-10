@@ -1,0 +1,6 @@
+# Exemplo propositalmente ruim: use com revisar_dockerfile.py
+FROM python:latest
+COPY . .
+RUN pip install -r requirements.txt
+ENV SENHA=123456
+CMD python -m uvicorn main:app --host 0.0.0.0 --port 8000

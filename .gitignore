@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+modelo_sentimentos.joblib
+.pytest_cache/
