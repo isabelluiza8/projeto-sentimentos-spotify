@@ -55,12 +55,6 @@ Depois abra o Swagger no navegador:
 
 **http://localhost:8000/docs**
 
-Para parar e remover o container:
-
-```bash
-docker stop api
-docker rm api
-```
 
 ---
 
