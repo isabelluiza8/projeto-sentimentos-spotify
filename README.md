@@ -4,7 +4,7 @@ Neste projeto criamos uma API que lê uma avaliação do Spotify e diz se ela é
 
 **Disciplina:** Projetar Aplicações Baseadas em IA na Nuvem
 
-**Autores:** Isabel e Raul Ramsés
+**Autores:** Isabel Luíza e Raul Ramsés
 
 ---
 
